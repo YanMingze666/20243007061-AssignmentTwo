@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Material 3 theme without an action bar; each screen supplies its own title image. -->
+    <style name="Base.Theme.WhackAMole" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/purple</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:statusBarColor">@color/purple</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.WhackAMole" parent="Base.Theme.WhackAMole">
+        <!-- Dark navigation controls are not available before API 27. -->
+        <item name="android:navigationBarColor">@color/black</item>
+    </style>
+</resources>

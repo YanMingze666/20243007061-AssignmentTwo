@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- API 27+ can use dark navigation icons on a white navigation bar. -->
+    <style name="Theme.WhackAMole" parent="Base.Theme.WhackAMole">
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>
