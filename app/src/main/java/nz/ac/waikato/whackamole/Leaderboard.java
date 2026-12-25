@@ -14,7 +14,7 @@ import java.util.Comparator;
 public class Leaderboard {
 
     /** Maximum number of players retained in the leaderboard. */
-    public static final int MAX_LEADERBOARD_SIZE = 5;
+    private static final int MAX_LEADERBOARD_SIZE = 5;
 
     private static Leaderboard leaderboardInstance;
 
